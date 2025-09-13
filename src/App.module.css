@@ -9,6 +9,7 @@
   max-width: 900px;
   margin: 0 auto;
   justify-content: center;
+  text-align: center;
 }
 
 .Header {
@@ -16,7 +17,7 @@
   width: 100%;
   margin: 0 auto;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
   justify-content: center;
   gap: 8px;
@@ -29,6 +30,8 @@
 
 .Title {
   margin: 0;
+  font-size: 2.5rem;
+  font-weight: 700;
 }
 
 .AppContainer {
@@ -37,4 +40,34 @@
   background: light-dark(#ffffff, #212121);
   border-radius: 16px;
   overflow-y: auto;
+}
+
+.DataLabel {
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.PriorityLabel {
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.Input {
+  font-size: 1em;
+  padding: 0.5em;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-right: 8px;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+}
+
+.TextArea {
+  font-size: 1em;
+  padding: 0.5em;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+  resize: vertical;
 }

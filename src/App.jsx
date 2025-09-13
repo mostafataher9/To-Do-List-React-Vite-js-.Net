@@ -9,7 +9,7 @@ function App() {
        <h1 className={styles.Title}>Todo List</h1>
      </header>
      
-     <div className={styles.AppContainer}>
+     <div className="w-72 p-4 bg-white/10 dark:bg-gray-800/50 rounded-2xl">
         <TodoForm />
      </div>
     </div>
